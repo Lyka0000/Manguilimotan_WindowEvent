@@ -1,0 +1,236 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background:
+    linear-gradient(rgba(27, 26, 26, 0.85), rgba(0,0,0,0.85)),
+    url("media/images/background.webp");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: #f0f4ff;
+  scroll-behavior: smooth;
+}
+
+/* ================= NAVIGATION ================= */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-list a:hover {
+  color: #9fd3ff;
+  text-shadow: 0 0 10px #9fd3ff;
+}
+
+/* ================= PROGRESS BAR ================= */
+#progress-bar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  height: 5px;
+  width: 0%;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  z-index: 999;
+}
+
+/* ================= HUD ================= */
+#hud {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  background: rgba(15, 25, 45, 0.9);
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  border: 1px solid rgba(159, 211, 255, 0.3);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  min-height: 100vh;
+  padding: 140px 60px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+}
+
+.overlay {
+  background: rgba(10, 20, 40, 0.85);
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 750px;
+  margin: auto;
+  box-shadow: 0 0 40px rgba(159, 211, 255, 0.2);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #9fd3ff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= SECTION TITLES ================= */
+section h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #9fd3ff, #ffffff, #9fd3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(159, 211, 255, 0.8);
+}
+
+/* ================= LEVEL GRID ================= */
+.levels-grid {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .levels-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .levels-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ================= LEVEL CARDS ================= */
+.level {
+  background: rgba(20, 30, 60, 0.85);
+  padding: 25px;
+  border-radius: 18px;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(159, 211, 255, 0.2);
+}
+
+.level:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(159, 211, 255, 0.5);
+}
+
+/* ================= UNLOCK ANIMATION ================= */
+.locked {
+  opacity: 0.3;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.unlocked {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= CHARACTER GRID ================= */
+.character-grid {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+/* ================= CHARACTER CARD ================= */
+.character-card {
+  background: rgba(15, 25, 50, 0.9);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(159, 210, 255, 0.834);
+}
+
+.character-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 35px rgba(97, 164, 223, 0.6);
+  border: 1px solid rgba(15, 25, 50, 0.9);
+}
+
+/* Character Name Highlight */
+.character-card h3 {
+  font-size: 1.4rem;
+  margin: 12px 0;
+  color: #9fd3ff;
+  text-shadow: 0 0 10px rgba(159, 211, 255, 0.8);
+}
+
+/* Softer Paragraph Color */
+.character-card p,
+.level p {
+  color: #e0e6f5;
+}
+
+/* Character Image */
+.character-card img {
+  width: 130px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid rgba(159, 211, 255, 0.5);
+}
+
+/* ================= BOSS SECTION ================= */
+.boss {
+  text-align: center;
+}
+
+.boss img {
+  width: 260px;
+  margin-top: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 0, 60, 0.6);
+}
+
+/* ================= LOADING SCREEN ================= */
+#loading-screen {
+  position: fixed;
+  inset: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  z-index: 9999;
+  transition: opacity 1s ease;
+}

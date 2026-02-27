@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frieren: United Against Aura</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <ul class="nav-list">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#levels">Journey</a></li>
+    <li><a href="#characters">Allies</a></li>
+    <li><a href="#boss">Final Battle</a></li>
+  </ul>
+</nav>
+
+<!-- Loading -->
+<div id="loading-screen">
+  <h1>Loading your quest...</h1>
+</div>
+
+<!-- Progress -->
+<div id="progress-bar"></div>
+
+<!-- HUD -->
+<div id="hud">
+  <div>Width: <span id="width"></span></div>
+  <div>Height: <span id="height"></span></div>
+  <div>Device: <span id="device"></span></div>
+</div>
+
+<!-- Boss Warning -->
+<div id="boss-warning">⚠️ Aura is Near...</div>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="overlay">
+    <h1>United Beyond Time</h1>
+    <p>Frieren and her companions gather once more to defeat Aura.</p>
+  </div>
+</section>
+
+<!-- LEVELS -->
+<section id="levels">
+  <h2>The Journey</h2>
+
+  <div class="levels-grid">
+    <article class="level locked">
+      <h3>Aftermath</h3>
+      <p>The world moves on. Frieren begins to understand loss.</p>
+    </article>
+
+    <article class="level locked">
+      <h3>Memories</h3>
+      <p>Himmel's legacy inspires the path forward.</p>
+    </article>
+
+    <article class="level locked">
+      <h3>Growth</h3>
+      <p>Fern and Stark grow stronger with each battle.</p>
+    </article>
+
+    <article class="level locked">
+      <h3>Unity</h3>
+      <p>The party reunites to face a new threat.</p>
+    </article>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section id="characters">
+  <h2>The Allies</h2>
+  <div id="character-list" class="character-grid"></div>
+</section>
+
+<!-- BOSS -->
+<section id="boss" class="boss locked">
+  <div class="overlay">
+    <h2>Final Boss: Aura the Guillotine</h2>
+    <p>
+      A powerful demon who manipulates souls and dominates through fear.
+      Only united can Frieren's party defeat her.
+    </p>
+    <img src="media/images/aura.webp" alt="Aura">
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
